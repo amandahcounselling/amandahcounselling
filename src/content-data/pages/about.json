@@ -54,17 +54,17 @@
       "items": [
         {
           "title": "Collaborative care",
-          "description": "While I can help guide you, I am not an expert on your life and what works best for you. You know yourself best, and counselling tends to work better when the goals, pace, and focus are shaped together. Throughout our work, I may encourage you to let me know what works and what doesn't, what you'd like more or less of, or what we may not have explored yet, so we can honour your specific needs.",
+          "description": "While I can offer guidance and support, you are the expert on your own life and what feels right for you. I believe counselling works best when we collaborate to shape the goals, pace, and focus of our work together. I encourage you to share what feels helpful, what doesn't, what you'd like more or less of, and anything we may not have explored yet. Your feedback and collaboration will help me better understand and honour your needs throughout our work together.",
           "icon": "HeartHandshake"
         },
         {
           "title": "Respect for lived experience",
-          "description": "Experiences shape our lives and influence our identities, beliefs, needs, relationships, and behaviours. My intention is to create a culturally-informed space where you can share your experiences without judgment. I'm dedicated to my continued learning and unlearning to support folks from diverse backgrounds and those harmed by systems in society.",
+          "description": "Our experiences shape who we are, influencing our identities, beliefs, needs, relationships, and the ways we move through the world. My intention is to create a welcoming, culturally-informed space where you can share your experiences without judgment. I'm committed to ongoing learning and unlearning, and my intention is to offer a space that honours your individuality and acknowledges the broader systems and experiences that may have impacted you.",
           "icon": "Trees"
         },
         {
           "title": "Practical support",
-          "description": "What's practical and helpful for one person may look quite different for another. You might want to create a dedicated space for self-reflection, explore what your body may be communicating, or practise new skills during our sessions. Between sessions, you may find it helpful to have exercises or homework, set personal goals, or give yourself time to process and integrate what comes up during your session. We can focus on what feels most helpful and practical for you.",
+          "description": "What's practical and helpful for one person may look quite different for another. You might want to create a dedicated space for self-reflection, explore what your body may be communicating, or practise new skills in sessions. Between sessions, you may find it helpful to have activities/homework, set personal goals, or give yourself time to process and integrate what comes up during your session. We can focus on what feels most helpful and practical for you.",
           "icon": "Leaf"
         }
       ]
