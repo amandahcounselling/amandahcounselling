@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { Mail, MapPin, Phone } from 'lucide-react';
+import { Mail, MapPin, Phone, Linkedin } from 'lucide-react';
 import { getBookCtaLabel, isPhoneEnabled, siteConfig } from '../config';
 import { getBookLinkProps } from '../lib/booking';
 import { withBase } from '../lib/paths';
@@ -66,6 +66,25 @@ useEffect(() => {
     <SharedField path="email" fallback={siteConfig.email} />
   </a>
 </p>
+
+{/* Social Links */}
+<div className="flex items-center gap-4 mt-4">
+  {siteConfig.socialLinks?.linkedin && (
+    <a
+      href={
+        siteConfig.socialLinks.linkedin.startsWith('http')
+          ? siteConfig.socialLinks.linkedin
+          : `https://${siteConfig.socialLinks.linkedin}`
+      }
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="LinkedIn"
+      className="text-muted-foreground hover:text-primary transition-colors"
+    >
+      <Linkedin className="h-5 w-5" />
+    </a>
+  )}
+</div>
 
 {/* Psychology Today Verification */}
 <div
