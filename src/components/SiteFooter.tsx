@@ -67,25 +67,6 @@ useEffect(() => {
   </a>
 </p>
 
-{/* Social Links */}
-<div className="flex items-center gap-4 mt-4">
-  {siteConfig.socialLinks?.linkedin && (
-    <a
-      href={
-        siteConfig.socialLinks.linkedin.startsWith('http')
-          ? siteConfig.socialLinks.linkedin
-          : `https://${siteConfig.socialLinks.linkedin}`
-      }
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label="LinkedIn"
-      className="text-muted-foreground hover:text-primary transition-colors"
-    >
-      <Linkedin className="h-5 w-5" />
-    </a>
-  )}
-</div>
-
 {/* Psychology Today Verification */}
 <div
   ref={psychologyTodayRef}
