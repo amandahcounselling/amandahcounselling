@@ -1,5 +1,6 @@
-import { useEffect, useRef } from 'react';
-import { Mail, MapPin, Phone, Linkedin } from 'lucide-react';
+
+ import { useEffect, useRef } from 'react';
+import { Mail, MapPin, Phone } from 'lucide-react';
 import { getBookCtaLabel, isPhoneEnabled, siteConfig } from '../config';
 import { getBookLinkProps } from '../lib/booking';
 import { withBase } from '../lib/paths';
